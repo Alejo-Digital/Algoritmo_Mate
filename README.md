@@ -2,6 +2,13 @@
 
 Este proyecto es una simulación de un sistema de atención y compras basado en un algoritmo matemático que incluye el cálculo de IVA y la representación de procesos mediante simbología técnica en ASCII.
 
+---
+
+### 🎓 Contexto Académico
+Este proyecto fue desarrollado como una **actividad académica del SENA** para la materia de **Matemáticas** durante la **etapa lectiva**. El objetivo es aplicar conceptos lógicos y matemáticos en un entorno de programación funcional.
+
+---
+
 ## 🚀 Características
 
 - **Simbología Técnica:** Representación visual de cada paso del proceso (Entrada/Salida, Decisión, Subprocesos, etc.) usando ASCII Art.
@@ -27,3 +34,4 @@ Este proyecto es una simulación de un sistema de atención y compras basado en 
 ## 📝 Notas del Desarrollador
 
 Este es un proyecto educativo diseñado para demostrar lógica de programación, estructuras de datos en Python y persistencia básica en formato JSON.
+# Algoritmo_Mate
