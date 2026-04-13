@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datos
+*.json
+!registro_pedidos.json
+
+# IDEs
+.vscode/
+.idea/
